@@ -12,6 +12,8 @@
 
 Une application TUI simple pour afficher les entrées clavier reçues par Ratatui, car Windows Terminal et VSCode interceptent certains raccourcis clavier avant que Ratatui ne les reçoive.
 
+Sous Windows, les lignes cyan **Crossterm** affichent les événements reçus par Ratatui. Les lignes jaunes **Win32 only** affichent les appuis et relâchements des touches Ctrl, Maj et Alt lus directement avec `ReadConsoleInputW`. Les raccourcis interceptés avant leur arrivée dans la console restent invisibles.
+
 [![Capture d'écran de l'application TUI](./Screenshot%202025-07-29%20103538.png)]
 
 ## Droits d’auteur
